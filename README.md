@@ -62,7 +62,7 @@ Es werden keine Daten gespeichert und keine Konfigurationsdateien benutzt; ein Z
 
 ## Bekannte Einschränkungen
 
-- Nur die vier Grundrechenarten; Potenzen, Wurzeln usw. sind nicht implementiert.
+- Nur die vier Grundrechenarten. **Nicht implementiert:** Wurzelberechnung und Logarithmen (Issue #7 / CR-0004); `rechner.py` enthält dafür keine Funktionen. Auch Potenzen o. Ä. fehlen.
 - Keine Kommandozeile, keine grafische Oberfläche.
 - Keine Eingabeprüfung: Die Funktionen verwenden einfach `+`, `-`, `*`, `/` (Zahlen, aber auch z. B. Strings bei `addieren`). Gleitkommazahlen unterliegen üblichen Rundungsfehlern (`0.1 + 0.2`). `dividieren` liefert immer einen Gleitkommawert.
 - Die Datei `README` (ohne Endung) enthält nur einen Platzhalter; maßgeblich ist diese `README.md`.
